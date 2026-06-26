@@ -1,0 +1,72 @@
+numpy most useful function
+1. arange() - aita range er moto kaj kore
+2. reshape() - aita matrix akare dey
+3. dtype= -> type change korar jonno
+4. astype() -> type change korar jonno
+5. sys.getsizeof -> memory te koto tuku jaiga nise ta dekhar jonno
+6. ndim = koita dimension ta dekhar jonno
+7. sort
+8. stacking = vstack/hstack ->
+9. spliting = vsplit/hsplit ->
+10. vectorize = upprer/lower
+11. cumsum -> cumulative sum(ক্রমযোজিত গণসংখ্যা (Cumulative Frequency) )
+
+
+
+# Array function
+1. min/max/prod/mean/median/variance-var/std/deviance/round/ceil/floor/camsum
+
+
+
+# Indexing
+fancy Indexing - jeikhane akta list dewa hoy, oita indexing akare kaj kore, index onujaie row ba col ferot dey
+
+
+# random value generate
+randint(start,stop, how-many) - aita integer e dey
+uniform(start, stop, how-mary) - aita floating a dey
+random()
+linspace(star,stop,how-many) - aita akta specific gap diya value dey
+
+
+
+# mathmetical functions
+
+sigmoid - user defined function for numpy . jeikhane amaora nijeder proyojone banai
+def sig(array):
+    return 1/(1+np.exp(-(array)))
+
+a = np.arange(100)
+sig(a)
+
+
+
+2. means squared error(MSE):
+In statistics, the mean squared error (MSE) or mean squared deviation (MSD) of an estimator (of a procedure for estimating an unobserved quantity) measures the average of the squares of the errors—that is, the average squared difference between the estimated values and the true value.
+
+পরিসংখ্যানে, কোনো এস্টিমেটরের (অর্থাৎ, কোনো অদৃশ্যমান রাশি অনুমানের পদ্ধতির) মিন স্কোয়ার্ড এরর (MSE) বা মিন স্কোয়ার্ড ডেভিয়েশন (MSD) হলো ত্রুটিগুলোর বর্গের গড়—অর্থাৎ, আনুমানিক মান এবং প্রকৃত মানের মধ্যেকার গড় বর্গীয় পার্থক্য।
+Mean Squared Error = 1/nZ
+
+MSE (Mean Squared Error)-এর মূল কাজ হলো model-এর prediction কতটা ভুল করছে সেটা measure করা।
+ 
+
+
+
+3. binary cross antropy
+Binary Cross Entropy = Binary classification model-এর ভুল probability measure করার loss function।
+Loss যত কম → Model তত ভালো। ✅
+
+
+
+
+4. categorical cross antropy
+
+(MSE আর BCE-এর পার্থক্য
+
+MSE বলে: "কতটা ভুল?"
+BCE বলে: "কতটা confidence নিয়ে ভুল?"
+
+এই জন্য classification problem-এ BCE বেশি ব্যবহার হয়।)
+
+
+Note : Binary Cross Entropy (BCE) → যখন ২টা class থাকে . Categorical Cross Entropy (CCE) → যখন ২টার বেশি class থাকে
